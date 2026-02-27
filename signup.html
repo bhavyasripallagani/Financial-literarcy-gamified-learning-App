@@ -1,0 +1,134 @@
+signup.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinEdu | Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .auth-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: radial-gradient(circle at top left, #1a1d2d, #0f111a);
+        }
+        .auth-card {
+            width: 100%;
+            max-width: 420px;
+            padding: 2.5rem;
+            text-align: center;
+        }
+        .auth-card .brand {
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        .auth-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            text-align: left;
+        }
+        .auth-input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .auth-input-group label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .auth-input {
+            width: 100%;
+            padding: 12px 16px;
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            outline: none;
+            transition: var(--transition);
+        }
+        .auth-input:focus {
+            border-color: var(--accent-neon);
+            box-shadow: 0 0 8px rgba(0, 255, 136, 0.2);
+        }
+        .auth-footer {
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .auth-link {
+            color: var(--accent-neon);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .auth-link:hover {
+            text-decoration: underline;
+        }
+        #signup-error, #signup-success {
+            font-size: 0.85rem;
+            display: none;
+            margin-bottom: 1rem;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        #signup-error {
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+        #signup-success {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="card auth-card">
+            <div class="brand">
+                <i class="fa-solid fa-chart-line neon-text"></i>
+                <h2>FinEdu</h2>
+            </div>
+            
+            <h3 style="margin-bottom: 8px">Create an Account</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 24px">Start learning how to build wealth today.</p>
+
+            <div id="signup-error"></div>
+            <div id="signup-success">Account created! Redirecting to login...</div>
+
+            <form id="signup-form" class="auth-form">
+                <div class="auth-input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="auth-input" placeholder="Alice Fin" required>
+                </div>
+
+                <div class="auth-input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="auth-input" placeholder="alice@example.com" required>
+                </div>
+                
+                <div class="auth-input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" class="auth-input" placeholder="••••••••" required>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="margin-top: 10px;">Sign Up</button>
+            </form>
+            
+            <div class="auth-footer">
+                Already have an account? <a href="login.html" class="auth-link">Sign In</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Frontend logic linking to backend -->
+    <script src="auth.js"></script>
+</body>
+</html>

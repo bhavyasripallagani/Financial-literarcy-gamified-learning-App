@@ -1,0 +1,19 @@
+users.json
+[
+  {
+    "id": "0c6b888c-7ce6-4f3f-8f5f-76b9b4a7a039",
+    "name": "Mohammad Raheem",
+    "email": "abdulraheemqadrirazvi786@gmail.com",
+    "password": "74e0a3b33d9061d555234f64180f4f25ee6afb78e3e3d090e99a5c0eaaaaee16",
+    "xp": 0,
+    "finCoins": 0
+  },
+  {
+    "id": "23a34ecd-7b05-4cd1-b60a-51b1e5400ad7",
+    "name": "mohammad Raheem",
+    "email": "abdulraheemqadrirazvi086@gmail.com",
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "xp": 0,
+    "finCoins": 0
+  }
+]

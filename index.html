@@ -1,0 +1,174 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinEdu | Gamified Wealth Builder</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fa-solid fa-chart-line neon-text"></i>
+                <h2>FinEdu</h2>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-border-all"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Courses</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>Tools</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+            </nav>
+
+            <div class="pro-upgrade-card">
+                <div class="glow-effect"></div>
+                <h4>Upgrade to Pro</h4>
+                <p>Unlock AI Assistant & Advanced Simulations</p>
+                <button class="btn-primary">Get Pro - $4.99</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" placeholder="Search courses, calculators, lessons...">
+                </div>
+                
+                <div class="user-stats">
+                    <div class="stat-badge streak" title="7 Day Streak!">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>7 Days</span>
+                    </div>
+                    <div class="stat-badge coins">
+                        <i class="fa-solid fa-coins"></i>
+                        <span>1,250 FinCoins</span>
+                    </div>
+                    <div class="profile-dropdown">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Profile" class="avatar">
+                        <div class="user-info">
+                            <span class="name">Alice Fin</span>
+                            <span class="level">Silver Investor level 4</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-grid">
+                
+                <!-- Gamification Progress -->
+                <section class="card progress-card col-span-2">
+                    <div class="card-header">
+                        <h3>Your Progress</h3>
+                        <span class="badge badge-gold">Top 15%</span>
+                    </div>
+                    
+                    <div class="xp-container">
+                        <div class="xp-info">
+                            <span class="current-xp" id="xp-display">1,450 XP</span>
+                            <span class="next-level">/ 2000 XP (Gold Wealth Builder)</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="xp-fill"></div>
+                        </div>
+                        <button class="btn-secondary" id="claim-daily-btn">Claim Daily XP (+50)</button>
+                    </div>
+
+                    <div class="achievements">
+                        <div class="achievement-icon unlocked" title="Budget Master"><i class="fa-solid fa-piggy-bank"></i></div>
+                        <div class="achievement-icon unlocked" title="First Investment"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                        <div class="achievement-icon locked" title="Debt Free Planner"><i class="fa-solid fa-credit-card"></i></div>
+                        <div class="achievement-icon locked" title="Options Trader"><i class="fa-solid fa-bolt"></i></div>
+                    </div>
+                </section>
+
+                <!-- SIP Calculator Widget -->
+                <section class="card calculator-card">
+                    <div class="card-header">
+                        <h3>Quick SIP Calculator</h3>
+                    </div>
+                    <div class="calc-form">
+                        <div class="input-group">
+                            <label>Monthly Investment ($)</label>
+                            <input type="number" id="sip-amount" value="500">
+                        </div>
+                        <div class="input-group">
+                            <label>Expected Return (%)</label>
+                            <input type="number" id="sip-rate" value="12">
+                        </div>
+                        <div class="input-group">
+                            <label>Time Period (Years)</label>
+                            <input type="range" id="sip-years" min="1" max="30" value="10">
+                            <span id="years-display">10 Years</span>
+                        </div>
+                        
+                        <div class="calc-result">
+                            <p>Estimated Returns</p>
+                            <h2 id="sip-result" class="neon-text">$116,169</h2>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recommended Course -->
+                <section class="card course-card col-span-2">
+                    <div class="card-header">
+                        <h3>Continue Learning</h3>
+                        <button class="btn-text">View All</button>
+                    </div>
+                    <div class="course-banner">
+                        <div class="course-info">
+                            <span class="tag">Intermediate</span>
+                            <h2>The Magic of Compound Interest</h2>
+                            <p>Learn how time works in your favor to build massive wealth exponentially.</p>
+                            <div class="course-meta">
+                                <span><i class="fa-solid fa-clock"></i> 45 mins</span>
+                                <span><i class="fa-solid fa-star"></i> +200 XP</span>
+                            </div>
+                            <button class="btn-primary mt-4">Resume Lesson</button>
+                        </div>
+                        <div class="course-visual">
+                            <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Portfolio Chart Preview -->
+                <section class="card chart-card">
+                    <div class="card-header">
+                        <h3>Market Insight Simulator</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="portfolioChart"></canvas>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
